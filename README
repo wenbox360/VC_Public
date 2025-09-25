@@ -1,0 +1,3 @@
+# Description
+
+I developed this ESP8266-based robot arm control system that combines computer vision and precise motor control for autonomous object tracking. I integrated a Pixy2 camera for real-time object detection, allowing the system to automatically adjust servo and stepper motors to track detected objects. I implemented custom timer interrupts for precise servo control, multi-task scheduling, and MQTT connectivity for IoT integration. I built this with PlatformIO.
